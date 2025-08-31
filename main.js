@@ -18,6 +18,9 @@
 // Configuration
 //=============================================================================
 
+// Add your Firebase API key here
+const firebaseApiKey = 'YOUR_API_KEY';AIzaSyBnyfqb61Bw5NLxjgZu5J11t8SRmOX7Vck
+
 // The DOM element that the Google Pay button will be rendered into
 const GPAY_BUTTON_CONTAINER_ID = 'gpay-container';
 
